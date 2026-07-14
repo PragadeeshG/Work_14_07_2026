@@ -1,0 +1,17 @@
+create table if not exists inhouse_data_scan_result(
+scan_result_id bigint not null,
+scan_job_id bigint null,
+asset_id varchar(255) null,
+total_files_scanned bigint null,
+total_records_scanned bigint null,
+sensitive_records_detected bigint null,
+policy_violations bigint null,
+scan_duration_seconds bigint null,
+highest_risk_level varchar(255) null,
+scan_summary varchar(255) null,
+result_location varchar(255) null,
+generated_by varchar(255) null,
+generated_date varchar(255) null,
+reviewed_date varchar(255) null,
+status varchar(255) null,
+constraint inhouse_data_scan_result_pk primary key(scan_result_id));

@@ -1,0 +1,16 @@
+create table if not exists inhouse_data_scan_policy(
+scan_policy_id bigint not null,
+policy_name varchar(255) null,
+policy_category varchar(255) null,
+scan_engine varchar(255) null,
+target_data_source varchar(255) null,
+scan_pattern varchar(255) null,
+classification_rule varchar(255) null,
+schedule_frequency varchar(255) null,
+notification_enabled varchar(255) null,
+auto_remediation_enabled varchar(255) null,
+created_by varchar(255) null,
+created_date varchar(255) null,
+initiated_by varchar(255) null,
+last_execution_time varchar(255) null,
+constraint inhouse_data_scan_policy_pk primary key(scan_policy_id));
